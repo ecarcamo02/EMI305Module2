@@ -1,0 +1,86 @@
+{
+  "repo": "claude-code-action",
+  "sbom_packages_count": 37,
+  "sbom_types": {
+    "github-action-workflow": 6,
+    "github-action": 22,
+    "npm": 9
+  },
+  "grype_total_vulnerabilities": 5,
+  "grype_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 5
+  },
+  "grype_top_vulnerabilities": [
+    {
+      "vuln_id": "GHSA-v9p9-hfj2-hcw8",
+      "package": "undici",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-vrm6-8vpv-qv8q",
+      "package": "undici",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-g9mf-h72j-4rw9",
+      "package": "undici",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-2mjp-6q6p-2qxm",
+      "package": "undici",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-4992-7rv2-5pvq",
+      "package": "undici",
+      "severity": "low",
+      "fix": "N/A"
+    }
+  ],
+  "codeql_total_issues": 16,
+  "codeql_by_severity": {
+    "error": 0,
+    "warning": 16,
+    "note": 0
+  },
+  "codeql_top_issues": [
+    {
+      "rule_id": "js/incomplete-multi-character-sanitization",
+      "level": "warning",
+      "file": "src/github/utils/sanitizer.ts",
+      "message": "This string may still contain [<!--](1), which may cause an HTML element injection vulnerability."
+    },
+    {
+      "rule_id": "js/xss-through-dom",
+      "level": "warning",
+      "file": "docs/create-app.html",
+      "message": "[DOM text](1) is reinterpreted as HTML without escaping meta-characters."
+    },
+    {
+      "rule_id": "js/http-to-file-access",
+      "level": "warning",
+      "file": "src/github/utils/image-downloader.ts",
+      "message": "Write to file system depends on [Untrusted data](1)."
+    },
+    {
+      "rule_id": "js/file-access-to-http",
+      "level": "warning",
+      "file": "src/entrypoints/post-buffered-inline-comments.ts",
+      "message": "Outbound network request depends on [file data](1)."
+    },
+    {
+      "rule_id": "js/file-access-to-http",
+      "level": "warning",
+      "file": "src/mcp/github-file-ops-server.ts",
+      "message": "Outbound network request depends on [file data](1)."
+    }
+  ]
+}

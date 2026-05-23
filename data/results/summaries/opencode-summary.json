@@ -1,0 +1,66 @@
+{
+  "repo": "opencode",
+  "sbom_packages_count": 80,
+  "sbom_types": {
+    "github-action": 80
+  },
+  "grype_total_vulnerabilities": 2,
+  "grype_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 2
+  },
+  "grype_top_vulnerabilities": [
+    {
+      "vuln_id": "GHSA-cxww-7g56-2vh6",
+      "package": "actions/download-artifact",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-cxww-7g56-2vh6",
+      "package": "actions/download-artifact",
+      "severity": "low",
+      "fix": "N/A"
+    }
+  ],
+  "codeql_total_issues": 218,
+  "codeql_by_severity": {
+    "error": 0,
+    "warning": 218,
+    "note": 0
+  },
+  "codeql_top_issues": [
+    {
+      "rule_id": "js/request-forgery",
+      "level": "warning",
+      "file": "github/index.ts",
+      "message": "The [URL](1) of this request depends on a [user-provided value](2)."
+    },
+    {
+      "rule_id": "js/request-forgery",
+      "level": "warning",
+      "file": "packages/opencode/src/cli/cmd/github.ts",
+      "message": "The [URL](1) of this request depends on a [user-provided value](2)."
+    },
+    {
+      "rule_id": "js/double-escaping",
+      "level": "warning",
+      "file": "packages/ui/src/context/marked.tsx",
+      "message": "This replacement may produce '&' characters that are double-unescaped [here](1)."
+    },
+    {
+      "rule_id": "js/incomplete-sanitization",
+      "level": "warning",
+      "file": "packages/console/core/script/promote-models.ts",
+      "message": "This does not escape backslash characters in the input."
+    },
+    {
+      "rule_id": "js/incomplete-sanitization",
+      "level": "warning",
+      "file": "packages/console/core/script/pull-models.ts",
+      "message": "This does not escape backslash characters in the input."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+# SBOM y CI/CD detectados en claude-code-action
+
+## Artefactos de GitHub Actions detectados
+- ./.github/workflows/ci.yml (github-action-workflow)
+  - valor: ./.github/workflows/ci.yml
+- ./.github/workflows/test-base-action.yml (github-action-workflow)
+  - valor: ./.github/workflows/test-base-action.yml
+- ./.github/workflows/test-custom-executables.yml (github-action-workflow)
+  - valor: ./.github/workflows/test-custom-executables.yml
+- ./.github/workflows/test-mcp-servers.yml (github-action-workflow)
+  - valor: ./.github/workflows/test-mcp-servers.yml
+- ./.github/workflows/test-settings.yml (github-action-workflow)
+  - valor: ./.github/workflows/test-settings.yml
+- ./.github/workflows/test-structured-output.yml (github-action-workflow)
+  - valor: ./.github/workflows/test-structured-output.yml
+- ./base-action (github-action)
+  - valor: ./base-action
+- ./base-action (github-action)
+  - valor: ./base-action
+- ./base-action (github-action)
+  - valor: ./base-action
+- ./base-action (github-action)
+  - valor: ./base-action
+- ./base-action (github-action)
+  - valor: ./base-action
+- actions/checkout (github-action)
+  - valor: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+- actions/checkout (github-action)
+  - valor: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+- actions/checkout (github-action)
+  - valor: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+- actions/checkout (github-action)
+  - valor: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+- actions/checkout (github-action)
+  - valor: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+- actions/checkout (github-action)
+  - valor: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+- actions/checkout (github-action)
+  - valor: actions/checkout@v6
+- actions/checkout (github-action)
+  - valor: actions/checkout@v6
+- actions/checkout (github-action)
+  - valor: actions/checkout@v6
+- actions/checkout (github-action)
+  - valor: actions/checkout@v6
+- actions/checkout (github-action)
+  - valor: actions/checkout@v6
+- anthropics/claude-code-action (github-action)
+  - valor: anthropics/claude-code-action@main
+- anthropics/claude-code-action (github-action)
+  - valor: anthropics/claude-code-action@main
+- anthropics/claude-code-action (github-action)
+  - valor: anthropics/claude-code-action@v1
+- oven-sh/setup-bun (github-action)
+  - valor: oven-sh/setup-bun@735343b667d3e6f658f44d0eca948eb6282f2b76
+- oven-sh/setup-bun (github-action)
+  - valor: oven-sh/setup-bun@v1
+- oven-sh/setup-bun (github-action)
+  - valor: oven-sh/setup-bun@v2
+
+## Archivos de workflow encontrados en el repositorio
+- `.github/workflows/ci-all.yml`
+- `.github/workflows/ci.yml`
+- `.github/workflows/claude-review.yml`
+- `.github/workflows/claude.yml`
+- `.github/workflows/issue-triage.yml`
+- `.github/workflows/non-write-users-check.yml`
+- `.github/workflows/release.yml`
+- `.github/workflows/sync-base-action.yml`
+- `.github/workflows/test-base-action.yml`
+- `.github/workflows/test-custom-executables.yml`
+- `.github/workflows/test-mcp-servers.yml`
+- `.github/workflows/test-settings.yml`
+- `.github/workflows/test-structured-output.yml`

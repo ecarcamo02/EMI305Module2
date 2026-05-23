@@ -1,0 +1,247 @@
+{
+  "total_vulnerabilities": 21,
+  "vulnerabilities_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 21
+  },
+  "vulnerabilities": [
+    {
+      "package_name": "vite",
+      "current_version": "6.4.1",
+      "vuln_id": "GHSA-p9ff-h696-f583",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "vite",
+      "current_version": "7.3.1",
+      "vuln_id": "GHSA-p9ff-h696-f583",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "vite",
+      "current_version": "7.3.1",
+      "vuln_id": "GHSA-v2wj-q39q-566r",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Vite: `server.fs.deny` bypassed with queries",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "vite",
+      "current_version": "6.4.1",
+      "vuln_id": "GHSA-4w7w-66w2-5vf9",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "vite",
+      "current_version": "7.3.1",
+      "vuln_id": "GHSA-4w7w-66w2-5vf9",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "2.3.1",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "4.0.3",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "astro",
+      "current_version": "6.0.4",
+      "vuln_id": "GHSA-j687-52p2-xcff",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Astro: XSS in define:vars via incomplete </script> tag sanitization",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "postcss",
+      "current_version": "8.5.8",
+      "vuln_id": "GHSA-qx2v-qp2m-jg93",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "postcss",
+      "current_version": "8.5.8",
+      "vuln_id": "GHSA-qx2v-qp2m-jg93",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "2.3.1",
+      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "4.0.3",
+      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "brace-expansion",
+      "current_version": "2.0.2",
+      "vuln_id": "GHSA-f886-m6hf-6m8v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "defu",
+      "current_version": "6.1.4",
+      "vuln_id": "GHSA-737v-mqg7-c878",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "defu: Prototype pollution via `__proto__` key in defaults argument",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "astro",
+      "current_version": "6.0.4",
+      "vuln_id": "GHSA-xr5h-phrj-8vxv",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Astro: Server island encrypted parameters vulnerable to cross-component replay",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "devalue",
+      "current_version": "5.6.4",
+      "vuln_id": "GHSA-77vg-94rm-hx3p",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Svelte devalue: DoS via sparse array deserialization",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "brace-expansion",
+      "current_version": "5.0.5",
+      "vuln_id": "GHSA-jxxr-4gwj-5jf2",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Large numeric range defeats documented `max` DoS protection",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "brace-expansion",
+      "current_version": "5.0.5",
+      "vuln_id": "GHSA-jxxr-4gwj-5jf2",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Large numeric range defeats documented `max` DoS protection",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "h3",
+      "current_version": "1.15.6",
+      "vuln_id": "GHSA-4hxc-9384-m385",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "h3: SSE Event Injection via Unsanitized Carriage Return (`\\r`) in EventStream Data and Comment Fields (Bypass of CVE Fix)",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "h3",
+      "current_version": "1.15.6",
+      "vuln_id": "GHSA-72gr-qfp7-vwhw",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "h3: Double Decoding in `serveStatic` Bypasses `resolveDotSegments` Path Traversal Protection via `%252e%252e`",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "smol-toml",
+      "current_version": "1.6.0",
+      "vuln_id": "GHSA-v3rj-xjv7-4jmq",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "smol-toml: Denial of Service via TOML documents containing thousands of consecutive commented lines",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    }
+  ],
+  "grype_metadata": {
+    "grype_version": "unknown",
+    "db_location": "",
+    "scanned_path": "/workspaces/produccion_software_emi305/data/repos/lum1104-understand-anything"
+  }
+}

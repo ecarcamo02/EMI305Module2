@@ -1,0 +1,53 @@
+{
+  "repo": "vulnerable-rest-api",
+  "sbom_packages_count": 1287,
+  "sbom_types": {
+    "npm": 1287
+  },
+  "grype_total_vulnerabilities": 136,
+  "grype_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 136
+  },
+  "grype_top_vulnerabilities": [
+    {
+      "vuln_id": "GHSA-2p57-rm9w-gvfp",
+      "package": "ip",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-vg7j-7cwx-8wgw",
+      "package": "mongoose",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-m7xq-9374-9rvx",
+      "package": "mongoose",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-wr3j-pwj9-hqq6",
+      "package": "webpack-dev-middleware",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-gcx4-mw62-g8wm",
+      "package": "rollup",
+      "severity": "low",
+      "fix": "N/A"
+    }
+  ],
+  "codeql_total_issues": 0,
+  "codeql_by_severity": {
+    "error": 0,
+    "warning": 0,
+    "note": 0
+  },
+  "codeql_top_issues": []
+}

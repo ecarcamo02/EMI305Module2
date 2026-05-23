@@ -1,0 +1,54 @@
+{
+  "repo": "dvws-node",
+  "sbom_packages_count": 529,
+  "sbom_types": {
+    "npm": 526,
+    "github-action": 3
+  },
+  "grype_total_vulnerabilities": 75,
+  "grype_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 75
+  },
+  "grype_top_vulnerabilities": [
+    {
+      "vuln_id": "GHSA-q4v7-4rhw-9hqm",
+      "package": "node-serialize",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-2p57-rm9w-gvfp",
+      "package": "ip",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-vg7j-7cwx-8wgw",
+      "package": "mongoose",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-mg49-jqgw-gcj6",
+      "package": "libxmljs",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-6433-x5p4-8jc7",
+      "package": "libxmljs",
+      "severity": "low",
+      "fix": "N/A"
+    }
+  ],
+  "codeql_total_issues": 0,
+  "codeql_by_severity": {
+    "error": 0,
+    "warning": 0,
+    "note": 0
+  },
+  "codeql_top_issues": []
+}

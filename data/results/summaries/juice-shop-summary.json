@@ -1,0 +1,22 @@
+{
+  "repo": "juice-shop",
+  "sbom_packages_count": 38,
+  "sbom_types": {
+    "github-action": 38
+  },
+  "grype_total_vulnerabilities": 0,
+  "grype_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "grype_top_vulnerabilities": [],
+  "codeql_total_issues": 0,
+  "codeql_by_severity": {
+    "error": 0,
+    "warning": 0,
+    "note": 0
+  },
+  "codeql_top_issues": []
+}

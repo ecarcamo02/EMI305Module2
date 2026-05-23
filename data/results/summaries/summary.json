@@ -1,0 +1,430 @@
+{
+  "repos": [
+    {
+      "repo": "brokencrystals-demo",
+      "sbom_packages_count": 7,
+      "sbom_types": {
+        "github-action": 6,
+        "npm": 1
+      },
+      "grype_total_vulnerabilities": 0,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "grype_top_vulnerabilities": [],
+      "codeql_total_issues": 0,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 0,
+        "note": 0
+      },
+      "codeql_top_issues": []
+    },
+    {
+      "repo": "claude-code-action",
+      "sbom_packages_count": 37,
+      "sbom_types": {
+        "github-action-workflow": 6,
+        "github-action": 22,
+        "npm": 9
+      },
+      "grype_total_vulnerabilities": 5,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 5
+      },
+      "grype_top_vulnerabilities": [
+        {
+          "vuln_id": "GHSA-v9p9-hfj2-hcw8",
+          "package": "undici",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-vrm6-8vpv-qv8q",
+          "package": "undici",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-g9mf-h72j-4rw9",
+          "package": "undici",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-2mjp-6q6p-2qxm",
+          "package": "undici",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-4992-7rv2-5pvq",
+          "package": "undici",
+          "severity": "low",
+          "fix": "N/A"
+        }
+      ],
+      "codeql_total_issues": 16,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 16,
+        "note": 0
+      },
+      "codeql_top_issues": [
+        {
+          "rule_id": "js/incomplete-multi-character-sanitization",
+          "level": "warning",
+          "file": "src/github/utils/sanitizer.ts",
+          "message": "This string may still contain [<!--](1), which may cause an HTML element injection vulnerability."
+        },
+        {
+          "rule_id": "js/xss-through-dom",
+          "level": "warning",
+          "file": "docs/create-app.html",
+          "message": "[DOM text](1) is reinterpreted as HTML without escaping meta-characters."
+        },
+        {
+          "rule_id": "js/http-to-file-access",
+          "level": "warning",
+          "file": "src/github/utils/image-downloader.ts",
+          "message": "Write to file system depends on [Untrusted data](1)."
+        },
+        {
+          "rule_id": "js/file-access-to-http",
+          "level": "warning",
+          "file": "src/entrypoints/post-buffered-inline-comments.ts",
+          "message": "Outbound network request depends on [file data](1)."
+        },
+        {
+          "rule_id": "js/file-access-to-http",
+          "level": "warning",
+          "file": "src/mcp/github-file-ops-server.ts",
+          "message": "Outbound network request depends on [file data](1)."
+        }
+      ]
+    },
+    {
+      "repo": "dvws-node",
+      "sbom_packages_count": 529,
+      "sbom_types": {
+        "npm": 526,
+        "github-action": 3
+      },
+      "grype_total_vulnerabilities": 75,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 75
+      },
+      "grype_top_vulnerabilities": [
+        {
+          "vuln_id": "GHSA-q4v7-4rhw-9hqm",
+          "package": "node-serialize",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-2p57-rm9w-gvfp",
+          "package": "ip",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-vg7j-7cwx-8wgw",
+          "package": "mongoose",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-mg49-jqgw-gcj6",
+          "package": "libxmljs",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-6433-x5p4-8jc7",
+          "package": "libxmljs",
+          "severity": "low",
+          "fix": "N/A"
+        }
+      ],
+      "codeql_total_issues": 0,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 0,
+        "note": 0
+      },
+      "codeql_top_issues": []
+    },
+    {
+      "repo": "genai-code-review",
+      "sbom_packages_count": 5,
+      "sbom_types": {
+        "github-action": 2,
+        "python": 3
+      },
+      "grype_total_vulnerabilities": 3,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 3
+      },
+      "grype_top_vulnerabilities": [
+        {
+          "vuln_id": "GHSA-9hjg-9r4m-mvj7",
+          "package": "requests",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-9wx4-h78v-vm56",
+          "package": "requests",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-gc5v-m9x4-r6x2",
+          "package": "requests",
+          "severity": "low",
+          "fix": "N/A"
+        }
+      ],
+      "codeql_total_issues": 4,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 4,
+        "note": 0
+      },
+      "codeql_top_issues": [
+        {
+          "rule_id": "py/unused-import",
+          "level": "warning",
+          "file": "tests/test_helpers.py",
+          "message": "Import of 'logging' is not used."
+        },
+        {
+          "rule_id": "py/unused-import",
+          "level": "warning",
+          "file": "tests/test_main.py",
+          "message": "Import of 'logging' is not used."
+        },
+        {
+          "rule_id": "py/unused-import",
+          "level": "warning",
+          "file": "tests/test_main.py",
+          "message": "Import of 'analyze_commit_files' is not used.\nImport of 'analyze_patch' is not used."
+        },
+        {
+          "rule_id": "py/imprecise-assert",
+          "level": "warning",
+          "file": "tests/test_openai_client.py",
+          "message": "assertTrue(a in b) cannot provide an informative message. Using assertIn(a, b) instead will give more informative messages."
+        }
+      ]
+    },
+    {
+      "repo": "juice-shop",
+      "sbom_packages_count": 38,
+      "sbom_types": {
+        "github-action": 38
+      },
+      "grype_total_vulnerabilities": 0,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "grype_top_vulnerabilities": [],
+      "codeql_total_issues": 0,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 0,
+        "note": 0
+      },
+      "codeql_top_issues": []
+    },
+    {
+      "repo": "lum1104-understand-anything",
+      "sbom_packages_count": 997,
+      "sbom_types": {
+        "npm": 989,
+        "github-action": 8
+      },
+      "grype_total_vulnerabilities": 21,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 21
+      },
+      "grype_top_vulnerabilities": [
+        {
+          "vuln_id": "GHSA-p9ff-h696-f583",
+          "package": "vite",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-p9ff-h696-f583",
+          "package": "vite",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-v2wj-q39q-566r",
+          "package": "vite",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-4w7w-66w2-5vf9",
+          "package": "vite",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-4w7w-66w2-5vf9",
+          "package": "vite",
+          "severity": "low",
+          "fix": "N/A"
+        }
+      ],
+      "codeql_total_issues": 0,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 0,
+        "note": 0
+      },
+      "codeql_top_issues": []
+    },
+    {
+      "repo": "opencode",
+      "sbom_packages_count": 80,
+      "sbom_types": {
+        "github-action": 80
+      },
+      "grype_total_vulnerabilities": 2,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2
+      },
+      "grype_top_vulnerabilities": [
+        {
+          "vuln_id": "GHSA-cxww-7g56-2vh6",
+          "package": "actions/download-artifact",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-cxww-7g56-2vh6",
+          "package": "actions/download-artifact",
+          "severity": "low",
+          "fix": "N/A"
+        }
+      ],
+      "codeql_total_issues": 218,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 218,
+        "note": 0
+      },
+      "codeql_top_issues": [
+        {
+          "rule_id": "js/request-forgery",
+          "level": "warning",
+          "file": "github/index.ts",
+          "message": "The [URL](1) of this request depends on a [user-provided value](2)."
+        },
+        {
+          "rule_id": "js/request-forgery",
+          "level": "warning",
+          "file": "packages/opencode/src/cli/cmd/github.ts",
+          "message": "The [URL](1) of this request depends on a [user-provided value](2)."
+        },
+        {
+          "rule_id": "js/double-escaping",
+          "level": "warning",
+          "file": "packages/ui/src/context/marked.tsx",
+          "message": "This replacement may produce '&' characters that are double-unescaped [here](1)."
+        },
+        {
+          "rule_id": "js/incomplete-sanitization",
+          "level": "warning",
+          "file": "packages/console/core/script/promote-models.ts",
+          "message": "This does not escape backslash characters in the input."
+        },
+        {
+          "rule_id": "js/incomplete-sanitization",
+          "level": "warning",
+          "file": "packages/console/core/script/pull-models.ts",
+          "message": "This does not escape backslash characters in the input."
+        }
+      ]
+    },
+    {
+      "repo": "vulnerable-rest-api",
+      "sbom_packages_count": 1287,
+      "sbom_types": {
+        "npm": 1287
+      },
+      "grype_total_vulnerabilities": 136,
+      "grype_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 136
+      },
+      "grype_top_vulnerabilities": [
+        {
+          "vuln_id": "GHSA-2p57-rm9w-gvfp",
+          "package": "ip",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-vg7j-7cwx-8wgw",
+          "package": "mongoose",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-m7xq-9374-9rvx",
+          "package": "mongoose",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-wr3j-pwj9-hqq6",
+          "package": "webpack-dev-middleware",
+          "severity": "low",
+          "fix": "N/A"
+        },
+        {
+          "vuln_id": "GHSA-gcx4-mw62-g8wm",
+          "package": "rollup",
+          "severity": "low",
+          "fix": "N/A"
+        }
+      ],
+      "codeql_total_issues": 0,
+      "codeql_by_severity": {
+        "error": 0,
+        "warning": 0,
+        "note": 0
+      },
+      "codeql_top_issues": []
+    }
+  ],
+  "total_repos": 8
+}

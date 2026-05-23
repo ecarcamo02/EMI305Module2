@@ -1,0 +1,67 @@
+{
+  "repo": "genai-code-review",
+  "sbom_packages_count": 5,
+  "sbom_types": {
+    "github-action": 2,
+    "python": 3
+  },
+  "grype_total_vulnerabilities": 3,
+  "grype_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 3
+  },
+  "grype_top_vulnerabilities": [
+    {
+      "vuln_id": "GHSA-9hjg-9r4m-mvj7",
+      "package": "requests",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-9wx4-h78v-vm56",
+      "package": "requests",
+      "severity": "low",
+      "fix": "N/A"
+    },
+    {
+      "vuln_id": "GHSA-gc5v-m9x4-r6x2",
+      "package": "requests",
+      "severity": "low",
+      "fix": "N/A"
+    }
+  ],
+  "codeql_total_issues": 4,
+  "codeql_by_severity": {
+    "error": 0,
+    "warning": 4,
+    "note": 0
+  },
+  "codeql_top_issues": [
+    {
+      "rule_id": "py/unused-import",
+      "level": "warning",
+      "file": "tests/test_helpers.py",
+      "message": "Import of 'logging' is not used."
+    },
+    {
+      "rule_id": "py/unused-import",
+      "level": "warning",
+      "file": "tests/test_main.py",
+      "message": "Import of 'logging' is not used."
+    },
+    {
+      "rule_id": "py/unused-import",
+      "level": "warning",
+      "file": "tests/test_main.py",
+      "message": "Import of 'analyze_commit_files' is not used.\nImport of 'analyze_patch' is not used."
+    },
+    {
+      "rule_id": "py/imprecise-assert",
+      "level": "warning",
+      "file": "tests/test_openai_client.py",
+      "message": "assertTrue(a in b) cannot provide an informative message. Using assertIn(a, b) instead will give more informative messages."
+    }
+  ]
+}

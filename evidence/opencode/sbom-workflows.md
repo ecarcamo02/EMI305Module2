@@ -1,0 +1,192 @@
+# SBOM y CI/CD detectados en opencode
+
+## Artefactos de GitHub Actions detectados
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-bun (github-action)
+  - valor: ./.github/actions/setup-bun
+- ./.github/actions/setup-git-committer (github-action)
+  - valor: ./.github/actions/setup-git-committer
+- ./.github/actions/setup-git-committer (github-action)
+  - valor: ./.github/actions/setup-git-committer
+- ./.github/actions/setup-git-committer (github-action)
+  - valor: ./.github/actions/setup-git-committer
+- ./.github/actions/setup-git-committer (github-action)
+  - valor: ./.github/actions/setup-git-committer
+- ./.github/actions/setup-git-committer (github-action)
+  - valor: ./.github/actions/setup-git-committer
+- SethCohen/github-releases-to-discord (github-action)
+  - valor: SethCohen/github-releases-to-discord@v1
+- actions/cache (github-action)
+  - valor: actions/cache@v4
+- actions/cache (github-action)
+  - valor: actions/cache@v4
+- actions/cache (github-action)
+  - valor: actions/cache@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v3
+- actions/checkout (github-action)
+  - valor: actions/checkout@v3
+- actions/checkout (github-action)
+  - valor: actions/checkout@v3
+- actions/checkout (github-action)
+  - valor: actions/checkout@v3
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v4
+- actions/checkout (github-action)
+  - valor: actions/checkout@v6
+- actions/checkout (github-action)
+  - valor: actions/checkout@v6
+- actions/create-github-app-token (github-action)
+  - valor: actions/create-github-app-token@v2
+- actions/download-artifact (github-action)
+  - valor: actions/download-artifact@v4
+- actions/download-artifact (github-action)
+  - valor: actions/download-artifact@v4
+- actions/github-script (github-action)
+  - valor: actions/github-script@v7
+- actions/github-script (github-action)
+  - valor: actions/github-script@v7
+- actions/github-script (github-action)
+  - valor: actions/github-script@v8
+- actions/github-script (github-action)
+  - valor: actions/github-script@v8
+- actions/setup-node (github-action)
+  - valor: actions/setup-node@v4
+- actions/setup-node (github-action)
+  - valor: actions/setup-node@v4
+- actions/setup-node (github-action)
+  - valor: actions/setup-node@v4
+- actions/upload-artifact (github-action)
+  - valor: actions/upload-artifact@v4
+- actions/upload-artifact (github-action)
+  - valor: actions/upload-artifact@v4
+- actions/upload-artifact (github-action)
+  - valor: actions/upload-artifact@v4
+- anomalyco/opencode/github (github-action)
+  - valor: anomalyco/opencode/github@latest
+- apple-actions/import-codesign-certs (github-action)
+  - valor: apple-actions/import-codesign-certs@v2
+- azure/artifact-signing-action (github-action)
+  - valor: azure/artifact-signing-action@v1
+- azure/login (github-action)
+  - valor: azure/login@v2
+- docker/login-action (github-action)
+  - valor: docker/login-action@v3
+- docker/login-action (github-action)
+  - valor: docker/login-action@v3
+- docker/setup-buildx-action (github-action)
+  - valor: docker/setup-buildx-action@v3
+- docker/setup-buildx-action (github-action)
+  - valor: docker/setup-buildx-action@v3
+- docker/setup-qemu-action (github-action)
+  - valor: docker/setup-qemu-action@v3
+- docker/setup-qemu-action (github-action)
+  - valor: docker/setup-qemu-action@v3
+- mikepenz/action-junit-report (github-action)
+  - valor: mikepenz/action-junit-report@v6
+- nixbuild/nix-quick-install-action (github-action)
+  - valor: nixbuild/nix-quick-install-action@v34
+- nixbuild/nix-quick-install-action (github-action)
+  - valor: nixbuild/nix-quick-install-action@v34
+- oven-sh/setup-bun (github-action)
+  - valor: oven-sh/setup-bun@v2
+- oven-sh/setup-bun (github-action)
+  - valor: oven-sh/setup-bun@v2
+- sst/opencode/github (github-action)
+  - valor: sst/opencode/github@latest
+
+## Archivos de workflow encontrados en el repositorio
+- `.github/workflows/beta.yml`
+- `.github/workflows/close-issues.yml`
+- `.github/workflows/close-stale-prs.yml`
+- `.github/workflows/compliance-close.yml`
+- `.github/workflows/containers.yml`
+- `.github/workflows/deploy.yml`
+- `.github/workflows/docs-locale-sync.yml`
+- `.github/workflows/docs-update.yml`
+- `.github/workflows/duplicate-issues.yml`
+- `.github/workflows/generate.yml`
+- `.github/workflows/nix-eval.yml`
+- `.github/workflows/nix-hashes.yml`
+- `.github/workflows/notify-discord.yml`
+- `.github/workflows/opencode.yml`
+- `.github/workflows/pr-management.yml`
+- `.github/workflows/pr-standards.yml`
+- `.github/workflows/publish-github-action.yml`
+- `.github/workflows/publish-vscode.yml`
+- `.github/workflows/publish.yml`
+- `.github/workflows/release-github-action.yml`
+- `.github/workflows/review.yml`
+- `.github/workflows/stats.yml`
+- `.github/workflows/storybook.yml`
+- `.github/workflows/sync-zed-extension.yml`
+- `.github/workflows/test.yml`
+- `.github/workflows/triage.yml`
+- `.github/workflows/typecheck.yml`

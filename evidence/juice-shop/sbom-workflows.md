@@ -1,0 +1,91 @@
+# SBOM y CI/CD detectados en juice-shop
+
+## Artefactos de GitHub Actions detectados
+- Gamesight/slack-workflow-status (github-action)
+  - valor: Gamesight/slack-workflow-status@26a36836c887f260477432e4314ec3490a84f309
+- Gamesight/slack-workflow-status (github-action)
+  - valor: Gamesight/slack-workflow-status@26a36836c887f260477432e4314ec3490a84f309
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/checkout (github-action)
+  - valor: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+- actions/download-artifact (github-action)
+  - valor: actions/download-artifact@9bc31d5ccc31df68ecc42ccf4149144866c47d8a
+- actions/setup-node (github-action)
+  - valor: actions/setup-node@5e21ff4d9bc1a8cf6de233a3057d20ec6b3fb69d
+- actions/setup-node (github-action)
+  - valor: actions/setup-node@5e21ff4d9bc1a8cf6de233a3057d20ec6b3fb69d
+- actions/setup-node (github-action)
+  - valor: actions/setup-node@5e21ff4d9bc1a8cf6de233a3057d20ec6b3fb69d
+- actions/stale (github-action)
+  - valor: actions/stale@5ebf00ea0e4c1561e9b43a292ed34424fb1d4578
+- actions/upload-artifact (github-action)
+  - valor: actions/upload-artifact@a8a3f3ad30e3422c9c7b888a15615d19a852ae32
+- akhileshns/heroku-deploy (github-action)
+  - valor: akhileshns/heroku-deploy@9fd0f9faae4aa93a38d6f5e25b9128589f1371b0
+- cirrus-actions/rebase (github-action)
+  - valor: cirrus-actions/rebase@b87d48154a87a85666003575337e27b8cd65f691
+- cypress-io/github-action (github-action)
+  - valor: cypress-io/github-action@59810ebfa5a5ac6fcfdcfdf036d1cd4d083a88f2
+- dawidd6/action-get-tag (github-action)
+  - valor: dawidd6/action-get-tag@727a6f0a561be04e09013531e73a3983a65e3479
+- dessant/lock-threads (github-action)
+  - valor: dessant/lock-threads@be8aa5be94131386884a6da4189effda9b14aa21
+- docker/build-push-action (github-action)
+  - valor: docker/build-push-action@0565240e2d4ab88bba5387d719585280857ece09
+- docker/build-push-action (github-action)
+  - valor: docker/build-push-action@4a13e500e55cf31b7a5d59a38ab2040ab0f42f56
+- docker/login-action (github-action)
+  - valor: docker/login-action@343f7c4344506bcbf9b4de18042ae17996df046d
+- docker/login-action (github-action)
+  - valor: docker/login-action@343f7c4344506bcbf9b4de18042ae17996df046d
+- docker/setup-buildx-action (github-action)
+  - valor: docker/setup-buildx-action@f95db51fddba0c2d1ec667646a06c2ce06100226
+- docker/setup-buildx-action (github-action)
+  - valor: docker/setup-buildx-action@f95db51fddba0c2d1ec667646a06c2ce06100226
+- docker/setup-qemu-action (github-action)
+  - valor: docker/setup-qemu-action@68827325e0b33c7199eb31dd4e31fbe9023e06e3
+- docker/setup-qemu-action (github-action)
+  - valor: docker/setup-qemu-action@68827325e0b33c7199eb31dd4e31fbe9023e06e3
+- github/codeql-action/analyze (github-action)
+  - valor: github/codeql-action/analyze@v2
+- github/codeql-action/autobuild (github-action)
+  - valor: github/codeql-action/autobuild@v2
+- github/codeql-action/init (github-action)
+  - valor: github/codeql-action/init@v2
+- nick-invision/retry (github-action)
+  - valor: nick-invision/retry@943e742917ac94714d2f408a0e8320f2d1fcafcd
+- softprops/action-gh-release (github-action)
+  - valor: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844
+- stefanzweifel/git-auto-commit-action (github-action)
+  - valor: stefanzweifel/git-auto-commit-action@3ea6ae190baf489ba007f7c92608f33ce20ef04a
+- stefanzweifel/git-auto-commit-action (github-action)
+  - valor: stefanzweifel/git-auto-commit-action@3ea6ae190baf489ba007f7c92608f33ce20ef04a
+- stefanzweifel/git-auto-commit-action (github-action)
+  - valor: stefanzweifel/git-auto-commit-action@3ea6ae190baf489ba007f7c92608f33ce20ef04a
+- zaproxy/action-baseline (github-action)
+  - valor: zaproxy/action-baseline@41aee98ebc7cf2802c3beae4e7d4336413a21e43
+
+## Archivos de workflow encontrados en el repositorio
+- `.github/workflows/ci.yml`
+- `.github/workflows/codeql-analysis.yml`
+- `.github/workflows/lint-fixer.yml`
+- `.github/workflows/lock.yml`
+- `.github/workflows/rebase.yml`
+- `.github/workflows/release.yml`
+- `.github/workflows/stale.yml`
+- `.github/workflows/update-challenges-www.yml`
+- `.github/workflows/update-news-www.yml`
+- `.github/workflows/zap_scan.yml`

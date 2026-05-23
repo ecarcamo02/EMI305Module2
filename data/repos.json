@@ -1,0 +1,29 @@
+{
+  "repositories": [
+    {
+      "url": "https://github.com/Lum1104/Understand-Anything.git",
+      "path": "data/repos/lum1104-understand-anything",
+      "ref": null
+    },
+    {
+      "url": "https://github.com/vulnerable-apps/juice-shop.git",
+      "path": "data/repos/juice-shop",
+      "ref": null
+    },
+    {
+      "url": "https://github.com/vulnerable-apps/dvws-node.git",
+      "path": "data/repos/dvws-node",
+      "ref": null
+    },
+    {
+      "url": "https://github.com/vulnerable-apps/vulnerable-rest-api.git",
+      "path": "data/repos/vulnerable-rest-api",
+      "ref": null
+    },
+    {
+      "url": "https://github.com/vulnerable-apps/brokencrystals-demo.git",
+      "path": "data/repos/brokencrystals-demo",
+      "ref": null
+    }
+  ]
+}
