@@ -93,7 +93,7 @@ Toda la data utilizada para determinar las vulnerabilidades y proponer solucione
 
 8. Conclusiones
 
-El análisis muestra que la mayor exposición está en dependencias de backend y en prácticas de código inseguras de tres repositorios clave. La propuesta de mitigación combina actualizaciones de dependencias, endurecimiento de CI/CD y mejoras humanas en revisión y testing. Con esta evidencia, el equipo puede priorizar primero los repositorios con mayor cantidad de vulnerabilidades y luego incorporar controles preventivos en pipelines y prácticas de desarrollo.
+El uso de SBOMS y las herramientas utilizadas en esta actividad permiten tener un catastro tanto de las dependencias como de las vulnerabilidades presentes en los repositorios, esto facilita de gran manera el conocimiento de los componentes de un proyecto así como las brechas de seguridad que pueda tener el proyecto, respecto al análisis realizado, este muestra que la mayor exposición está en dependencias de backend y en prácticas de código inseguras de tres repositorios clave. La propuesta de mitigación combina actualizaciones de dependencias, endurecimiento de CI/CD y mejoras humanas en revisión y testing. Con esta evidencia, el equipo puede priorizar primero los repositorios con mayor cantidad de vulnerabilidades y luego incorporar controles preventivos en pipelines y prácticas de desarrollo.
 
 
 
